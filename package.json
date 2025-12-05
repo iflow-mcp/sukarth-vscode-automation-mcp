@@ -1,0 +1,69 @@
+{
+    "name": "vscode-automation-mcp",
+    "version": "1.0.0",
+    "description": "An MCP server that enables AI agents to automate VSCode by allowing them to interact with the UI, execute commands, inspect the DOM, and control the editor programmatically",
+    "author": "Sukarth Acharya",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/sukarth/vscode-automation-mcp.git"
+    },
+    "homepage": "https://github.com/sukarth/vscode-automation-mcp#readme",
+    "bugs": {
+        "url": "https://github.com/sukarth/vscode-automation-mcp/issues"
+    },
+    "keywords": [
+        "mcp",
+        "model-context-protocol",
+        "vscode",
+        "automation",
+        "ui-automation",
+        "ai-agents",
+        "extension-development",
+        "testing",
+        "claude",
+        "copilot",
+        "cursor"
+    ],
+    "type": "module",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "bin": {
+        "vscode-automation-mcp": "dist/index.js"
+    },
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE"
+    ],
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsx watch src/index.ts",
+        "start": "node dist/index.js",
+        "clean": "rimraf dist",
+        "prepare": "npm run build",
+        "lint": "eslint src/**/*.ts",
+        "typecheck": "tsc --noEmit",
+        "validate": "tsx scripts/validate.ts"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.12.0",
+        "sharp": "^0.33.5",
+        "vscode-extension-tester": "^8.11.0",
+        "zod": "^3.25.0"
+    },
+    "devDependencies": {
+        "@types/fs-extra": "^11.0.4",
+        "@types/node": "^22.10.1",
+        "eslint": "^9.16.0",
+        "rimraf": "^6.0.1",
+        "tsx": "^4.19.2",
+        "typescript": "^5.7.2"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "publishConfig": {
+        "access": "public"
+    }
+}

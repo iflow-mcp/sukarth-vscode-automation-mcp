@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Test coverage
+coverage/
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+
+# VSCode Extension Tester storage
+.vscode-test/
+test-resources/
+
+# Screenshots (generated during testing)
+screenshots/
+
+# Lock files (optional - some projects include these)
+# package-lock.json
+# yarn.lock
+
+# TypeScript cache
+*.tsbuildinfo
+
+# npm
+.npm
+.npmrc.local
+
+# ESLint cache
+.eslintcache
+
+# Misc
+*.bak
+*.backup
